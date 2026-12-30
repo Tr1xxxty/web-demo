@@ -7,371 +7,255 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Rozkwitnie. Rośliny doniczkowe, donice i zieleń na balkon w Śródmieściu</title>
 <meta name="description" content="Rośliny, donice, osłonki, podłoża i nawozy, a także aranżacja zieleni we wnętrzach, na balkonach i tarasach.">
-<meta name="design" content="ink-olive · grotesk-work · poster · light · герой poster">
+<meta name="design" content="прогулка · zahradnictvo 1 · Bricolage Grotesque">
 <style>
-
-@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/space-grotesk-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/space-grotesk-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
-@font-face{font-family:'Work Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/work-sans-latin.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
-@font-face{font-family:'Work Sans';font-style:normal;font-weight:100 900;font-display:swap;src:url('fonts/work-sans-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}
-
-:root{
-  --bg:#F0F2E6;--surface:#e8eade;--surface2:#f8f9f3;--text:#14170F;--muted:#777a70;--line:#c4c6bb;--accent:#6B8E23;--accent2:#4E691A;--on-accent:#ffffff;--ink:#14170F;--ink-text:#F0F2E6;--ink-muted:#aeb0a6;--paper:#F0F2E6;
-  --pad:clamp(18px,4vw,44px);
-  --radius:6px;
-  --block:clamp(44px,6.4vw,96px);
-  --gap:clamp(18px,2.4vw,28px);
-  --display:'Space Grotesk',Georgia,serif;
-  --body:'Work Sans',system-ui,sans-serif;
+@font-face{font-family:'Bricolage Grotesque';font-weight:100 900;font-display:swap;src:url('fonts/bricolage-grotesque-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:'Bricolage Grotesque';font-weight:100 900;font-display:swap;src:url('fonts/bricolage-grotesque-latin-ext.woff2') format('woff2');unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20AB}
+@font-face{font-family:'Manrope';font-weight:100 900;font-display:swap;src:url('fonts/manrope-latin.woff2') format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2212}
+@font-face{font-family:'Manrope';font-weight:100 900;font-display:swap;src:url('fonts/manrope-latin-ext.woff2') format('woff2');unicode-range:U+0100-02FF,U+1E00-1EFF,U+20A0-20AB}
+:root{--sky:#c9ecd0;--mid:#2b7446;--deep:#0b3320;--frost:#f4fdee;--paper:#f0faf0;--ink:#0b3320;--accent:#e8f56a;--on:#0b3320;--pop:#f58bb0;--disp:'Bricolage Grotesque',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 'Manrope',system-ui,sans-serif;color:var(--frost);background:var(--deep);overflow-x:hidden}
+h1,h2,h3,.say,.bigname,.addr,.hoursbig,.total strong,.brand{font-family:var(--disp);text-wrap:balance}
+h2{font-size:clamp(2.2rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.02em;font-weight:760}
+h3{line-height:1.2;font-weight:700}
+a{color:inherit}img{max-width:100%;display:block}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+.sky{position:fixed;inset:0;z-index:-2;background:linear-gradient(var(--sky) 0,var(--mid) 34%,var(--deep) 100%)}
+#gl{position:fixed;left:0;top:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none;opacity:0;transition:opacity .8s}
+.ready #gl{opacity:1}
+.top{position:fixed;z-index:20;left:14px;right:14px;top:12px;display:flex;align-items:center;gap:18px;padding:8px 10px 8px 22px;border-radius:99px;background:color-mix(in srgb,var(--deep) 74%,transparent);border:1px solid color-mix(in srgb,var(--frost) 30%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.brand{font-weight:800;font-size:1.25rem;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.top nav{display:flex;gap:4px;margin:0 auto}
+.top nav a,.tools button{text-decoration:none;padding:7px 14px;border-radius:99px;font-size:.92rem;font-weight:600;white-space:nowrap}
+.top nav a:hover,.tools button:hover{background:color-mix(in srgb,var(--frost) 16%,transparent)}
+.top nav a[aria-current]{background:var(--frost);color:var(--deep)}
+.tools{display:flex;gap:4px}
+.tools #cartBtn{background:var(--accent);color:var(--on)}
+#cartCount{display:inline-block;min-width:1.5em;margin-left:4px;border-radius:99px;background:var(--on);color:var(--accent);font-size:.8rem;line-height:1.5em;text-align:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 26px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid transparent;line-height:1.2;text-align:center;transition:transform .2s,filter .2s}
+.btn.hot{background:var(--accent);color:var(--on)}
+.btn.line{border-color:currentColor}
+.btn.dark{background:var(--ink);color:var(--paper)}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:default;transform:none}
+.view{display:none}
+body[data-view=start] #v-start,body[data-view=catalog] #v-catalog{display:block}
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.bigname{position:absolute;left:4vw;right:4vw;top:18%;text-align:center;font-size:clamp(3rem,12vw,11rem);line-height:.95;font-weight:800;letter-spacing:-.035em;overflow-wrap:anywhere;text-shadow:0 14px 50px rgba(0,0,0,.45)}
+.ready .bigname{opacity:0}
+.herobar{position:relative;margin:110px 14px 14px;padding:20px 26px;border-radius:28px;display:flex;align-items:center;justify-content:space-between;gap:18px 30px;flex-wrap:wrap;background:color-mix(in srgb,var(--deep) 78%,transparent);border:1px solid color-mix(in srgb,var(--frost) 26%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.herotext{flex:1 1 340px;min-width:0}
+.badge{font-size:.9rem;color:var(--accent);font-weight:700}
+.herobar h1{font-size:clamp(1.35rem,2.3vw,2.1rem);line-height:1.12;font-weight:760}
+.herobar .sub{font-size:.96rem;line-height:1.5;margin-top:6px;opacity:.9;max-width:44em}
+.herohours{font-weight:700;color:var(--accent)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.walk{height:170vh;position:relative}
+.say{position:absolute;left:5vw;font-size:clamp(2.6rem,6.6vw,6.6rem);font-weight:800;line-height:.98;letter-spacing:-.03em;max-width:min(8.5em,90vw);text-shadow:0 6px 34px rgba(0,0,0,.75),0 0 12px rgba(0,0,0,.45);overflow-wrap:anywhere}
+.say:nth-child(1){top:12%}
+.say:nth-child(2){top:45%;left:auto;right:5vw;text-align:right;color:var(--accent)}
+.say:nth-child(3){top:76%;left:8vw}
+.pane{margin:0 14px 14vh;border-radius:44px;padding:clamp(34px,5.5vw,78px) clamp(18px,4.5vw,68px);background:color-mix(in srgb,var(--paper) 95%,transparent);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.35);position:relative}
+.phead{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 30px;flex-wrap:wrap;margin-bottom:38px}
+.sample{font-weight:700;font-size:.92rem;padding:6px 16px;border:2px dashed currentColor;border-radius:99px}
+.shelf{display:grid;gap:42px 22px;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr))}
+.item{display:flex;flex-direction:column;min-width:0}
+.art{position:relative;aspect-ratio:4/4.3;border-radius:999px 999px 10px 10px;background:linear-gradient(color-mix(in srgb,var(--mid) 34%,var(--paper)),color-mix(in srgb,var(--accent) 24%,var(--paper)) 78%,color-mix(in srgb,var(--ink) 16%,var(--paper)) 78%);overflow:hidden;border:6px solid color-mix(in srgb,var(--paper) 60%,#fff)}
+.art img{position:absolute;inset:6% 0 0;width:100%;height:94%;object-fit:contain;object-position:bottom;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.item:hover .art img{transform:translateY(-8px) scale(1.05)}
+.item h3{font-size:1.3rem;margin-top:16px}
+.item p{font-size:.93rem;line-height:1.5;margin:4px 0 12px;opacity:.82}
+.buy{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.buy strong{font:800 1.45rem var(--disp)}
+.buy button{padding:9px 18px;border-radius:99px;background:var(--ink);color:var(--paper);font-weight:700;font-size:.9rem;min-height:42px;transition:transform .2s}
+.buy button:hover{transform:translateY(-2px)}
+.buy button.done{background:var(--accent);color:var(--on)}
+.more{margin-top:40px}
+.facts ul{list-style:none;display:grid;gap:0;margin-top:30px}
+.facts li{font-family:var(--disp);font-size:clamp(1.35rem,2.6vw,2.1rem);font-weight:700;line-height:1.25;padding:22px 0;border-top:2px solid color-mix(in srgb,var(--ink) 16%,transparent)}
+.metrics{display:flex;flex-wrap:wrap;gap:30px 60px}
+.metrics b{display:block;font:800 clamp(2.6rem,6vw,4.8rem)/1 var(--disp)}
+.prices table{width:100%;border-collapse:collapse;margin-top:28px}
+.prices td{padding:16px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent);vertical-align:top;font-size:1.1rem;font-weight:600}
+.prices td+td{text-align:right;font:800 1.3rem var(--disp);white-space:nowrap;padding-left:16px}
+.prices small{display:block;font-weight:400;font-size:.9rem;opacity:.75}
+.about p{font-family:var(--disp);font-size:clamp(1.5rem,3vw,2.5rem);line-height:1.3;max-width:30em;margin-top:22px}
+.faq details{border-top:2px solid color-mix(in srgb,var(--ink) 16%,transparent);padding:6px 0}
+.faq h2{margin-bottom:28px}
+.faq summary{cursor:pointer;font:700 1.25rem var(--disp);padding:14px 0}
+.faq details p{padding:0 0 18px;max-width:48em}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:14px}
+.photos img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px}
+.contact{margin:14px;border-radius:44px;background:color-mix(in srgb,var(--deep) 93%,transparent);border:1px solid color-mix(in srgb,var(--frost) 22%,transparent);padding:clamp(32px,5.5vw,78px) clamp(20px,4.5vw,68px);scroll-margin-top:110px}
+.contact h2{color:var(--accent);margin-bottom:40px}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:40px}
+.addr{font-size:clamp(1.7rem,2.6vw,2.4rem);font-weight:760;line-height:1.15;margin-bottom:22px}
+.state{font-weight:700;margin-bottom:14px}
+.hours table{border-collapse:collapse}
+.hours td{padding:5px 0;font-size:1.05rem}
+.hours td+td{padding-left:26px;font-weight:700}
+.hours tr[data-today] td{color:var(--accent)}
+.links{list-style:none}
+.links li{border-bottom:1px solid color-mix(in srgb,var(--frost) 22%,transparent)}
+.links a{display:block;padding:12px 0;text-decoration:none;font-weight:700;font-size:1.15rem;overflow-wrap:anywhere}
+.links a:hover{color:var(--accent)}
+footer{padding:30px 20px 40px;text-align:center;font-size:.87rem}
+footer div{display:inline-block;background:color-mix(in srgb,var(--deep) 85%,transparent);padding:10px 20px;border-radius:18px;max-width:60em}
+#v-catalog{padding-top:96px;min-height:100vh}
+#v-catalog .pane{margin-bottom:14px}
+dialog{border:0;border-radius:28px;background:var(--paper);color:var(--ink);width:min(480px,calc(100% - 24px));max-height:88vh;padding:24px;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
+.dhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dhead h2{font-size:2rem}
+.x{text-decoration:underline;font-weight:700}
+#cartList{list-style:none}
+#cartList li{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 18%,transparent)}
+#cartList img{width:60px;height:60px;border-radius:14px;background:color-mix(in srgb,var(--accent) 22%,var(--paper))}
+#cartList li>div:not(.qty){flex:1;min-width:0}
+#cartList h3{font-size:1rem}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:34px;height:34px;border-radius:50%;border:2px solid var(--ink);font-weight:800}
+.total{display:flex;justify-content:space-between;align-items:baseline;margin:18px 0}
+.total strong{font-size:2rem}
+dialog .btn{width:100%}
+.note{margin-top:14px;font-size:.9rem;font-weight:600}
+label{display:block;font-weight:700;margin-bottom:14px}
+input{display:block;width:100%;font:inherit;padding:12px 14px;margin-top:4px;border-radius:14px;border:2px solid color-mix(in srgb,var(--ink) 25%,transparent);background:#fff;color:#111}
+@media(max-width:760px){
+ .top{flex-wrap:wrap;gap:4px;border-radius:24px;padding:8px 10px;left:8px;right:8px;top:8px}
+ .brand{margin-right:auto;padding-left:6px;font-size:1.1rem;max-width:44vw}
+ .top nav{order:3;width:100%;justify-content:space-between;gap:0}
+ .top nav a{padding:5px 8px;font-size:.82rem}
+ .tools button{padding:5px 9px;font-size:.82rem}
+ .herobar{margin:110px 8px 8px;padding:16px;gap:12px;border-radius:24px}
+ .herotext{flex-basis:100%}
+ .herobar h1{font-size:1.3rem}
+ .herobar .sub{font-size:.9rem}
+ .acts{width:100%}
+ .acts .btn{flex:1 1 140px;padding:8px 12px;min-height:46px;font-size:.92rem}
+ .bigname{top:22%}
+ .walk{height:160vh}
+ .pane{margin:0 8px 9vh;border-radius:30px}
+ .contact{margin:8px;border-radius:30px}
+ .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}
+ .item h3{font-size:1.02rem;overflow-wrap:anywhere}
+ .item p{font-size:.83rem}
+ .art{border-width:4px}
+ .buy strong{font-size:1.2rem}
+ .buy button{width:100%}
 }
-
-*,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.62;
-  -webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums;overflow-x:hidden}
-/* Фон — материал, а не заливка: мелкое зерно убирает ощущение плоского цвета. */
-body{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.07'/%3E%3C/svg%3E")}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block;height:auto}
-h1,h2,h3{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-0.012em;line-height:1.04;text-wrap:balance;}
-h1{font-size:var(--h1,clamp(2.3rem,7.2vw,5.4rem))}
-h2{font-size:clamp(1.5rem,3.4vw,2.5rem);margin-bottom:clamp(16px,2.4vw,30px)}
-h3{font-size:1.08rem;line-height:1.28;letter-spacing:0;font-weight:700}
-p{margin:0}
-.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 var(--pad)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;
-  border:1px solid transparent;border-radius:var(--radius);font:inherit;font-weight:600;cursor:pointer;white-space:nowrap;transition:background .2s,color .2s,transform .2s}
-.btn-fill{background:var(--accent);color:var(--on-accent)}
-.btn-fill:hover{background:var(--accent2);transform:translateY(-1px)}
-.btn-line{border-color:var(--line)}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-
-.demo-note{background:var(--ink);color:var(--ink-text);font-size:14px;line-height:1.4;padding:9px var(--pad);text-align:center}
-
-/* ── шапка-строка ── */
-.tape{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.tape-in{display:flex;align-items:center;gap:clamp(12px,3vw,28px);padding:11px var(--pad);font-size:14px}
-.tape-name{font-family:var(--display);font-weight:600;font-size:16px;white-space:nowrap;letter-spacing:-0.012em}
-.tape-grow{flex:1 1 auto}
-.tape-call{border-bottom:1px solid var(--accent);padding-bottom:1px;white-space:nowrap}
-.state{display:inline-flex;align-items:center;gap:7px;color:var(--muted);white-space:nowrap}
-.state i{width:7px;height:7px;border-radius:50%;background:var(--muted)}
-.state[data-open="true"]{color:var(--text)}
-.state[data-open="true"] i{background:var(--accent)}
-
-/* ── первый экран ── */
-.hero{position:relative;display:flex;overflow:hidden}
-.hero-in{position:relative;z-index:2;width:100%}
-.hero h1{max-width:15ch}
-.hero-sub{margin-top:clamp(14px,2vw,22px);max-width:46ch;color:var(--muted);font-size:clamp(1.02rem,1.3vw,1.16rem)}
-.hero-foot{display:flex;flex-wrap:wrap;gap:16px clamp(20px,4vw,48px);align-items:flex-end;justify-content:space-between;
-  margin-top:clamp(20px,3vw,36px);border-top:1px solid var(--line);padding-top:16px}
-.hero-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero-note{color:var(--muted);font-size:.95rem}
-.hero-hours{text-align:right}
-.hero-hours .k{display:block;color:var(--muted);font-size:14px}
-.hero-hours .v{display:block;font-family:var(--display);font-size:clamp(1.3rem,2.6vw,2.1rem);line-height:1.1;margin-top:4px}
-
-.hero-full{align-items:flex-end;min-height:min(88vh,880px);background-image:var(--photo);background-size:cover;background-position:center}
-.hero-full::after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(0,0,0,.32) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.78) 100%)}
-.hero-full .hero-in{color:#fff;padding:0 var(--pad) clamp(24px,4vw,46px)}
-.hero-full h1,.hero-full .hero-hours .v{color:#fff}
-.hero-full .hero-sub{color:rgba(255,255,255,.86)}
-.hero-full .hero-hours .k{color:rgba(255,255,255,.72)}
-.hero-full .hero-foot{border-color:rgba(255,255,255,.24)}
-
-.hero-bottom{flex-direction:column;min-height:min(92vh,920px)}
-.hero-media{flex:1 1 auto;min-height:46vh;background-image:var(--photo);background-size:cover;background-position:center;width:100%}
-.hero-bottom .hero-in{padding:clamp(22px,3vw,40px) var(--pad) clamp(20px,3vw,40px);background:var(--bg)}
-
-.hero-split{align-items:center;gap:clamp(20px,4vw,52px);padding:clamp(28px,5vw,72px) var(--pad);min-height:min(78vh,760px);flex-wrap:wrap}
-.hero-split .hero-in{flex:1 1 420px}
-.hero-art{flex:0 1 min(46vw,620px);display:flex;justify-content:center;min-width:0}
-.hero-art .art{width:100%;height:auto;filter:drop-shadow(0 30px 50px rgba(0,0,0,.28))}
-.hero-art .art-line{color:var(--accent)}
-.hero-art .art-line path,.hero-art .art-line circle,.hero-art .art-line ellipse,.hero-art .art-line rect{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-
-.hero-poster{align-items:flex-end;min-height:min(86vh,860px);padding:0 var(--pad)}
-.hero-poster .art{position:absolute;top:50%;right:calc(var(--pad) * -0.3);transform:translateY(-54%);width:min(52vw,700px);height:auto;z-index:1;filter:drop-shadow(0 34px 54px rgba(0,0,0,.3))}
-.hero-poster .art-line{color:var(--accent);position:absolute;top:44%;right:5%;transform:translateY(-50%);width:min(36vw,440px);z-index:1}
-.hero-poster .hero-in{padding-bottom:clamp(24px,4vw,44px)}
-
-.hero-type{min-height:min(70vh,720px);align-items:flex-end}
-.hero-type .hero-in{padding:clamp(40px,7vw,96px) var(--pad) clamp(30px,4vw,54px)}
-
-@supports (animation-timeline: scroll()){
-  @media (prefers-reduced-motion: no-preference){
-    .hero h1{animation:hero-drift linear both;animation-timeline:scroll(root block);animation-range:0 80vh}
-    @keyframes hero-drift{from{transform:none}to{transform:translate3d(-2.5%,0,0)}}
-    .hero-poster .art,.hero-poster .art-line{animation:hero-turn linear both;animation-timeline:scroll(root block);animation-range:0 90vh}
-    @keyframes hero-turn{from{transform:translateY(-54%) rotate(-5deg)}to{transform:translateY(-47%) rotate(4deg)}}
-  }
-}
-@media (prefers-reduced-motion: reduce){
-  .hero h1,.hero-poster .art,.hero-poster .art-line{animation:none!important;transform:none!important}
-}
-
-/* ── шапка «журнал» / «каталог» ── */
-.masthead{padding:clamp(30px,5vw,72px) 0 clamp(20px,3vw,40px);border-bottom:1px solid var(--line)}
-.masthead-top{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--muted);font-size:15px;margin-bottom:clamp(20px,4vw,44px)}
-.masthead-name{font-family:var(--display);font-weight:600;color:var(--text)}
-.masthead-call{margin-top:clamp(18px,2.4vw,30px)}
-@media(min-width:900px){.masthead-art{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}.masthead-art h1{font-size:clamp(2.6rem,5.2vw,4.4rem)}}
-@media(max-width:899px){.masthead .lead-art .art{width:min(62%,240px);margin-top:26px}}
-.masthead h1{max-width:20ch;font-size:clamp(2.4rem,7.8vw,6rem)}
-.masthead-sub{margin-top:clamp(16px,2.4vw,26px);max-width:52ch;color:var(--muted);font-size:clamp(1.05rem,1.4vw,1.2rem)}
-.masthead-foot{display:flex;flex-wrap:wrap;gap:12px clamp(18px,4vw,44px);margin-top:clamp(24px,3.4vw,44px);font-size:15px;color:var(--muted)}
-
-/* ── схема «боковая колонка» ── */
-.page-side{display:grid;gap:clamp(20px,4vw,56px);max-width:1160px;margin:0 auto;padding:0 var(--pad)}
-@media(min-width:900px){.page-side{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:start}}
-.side-sticky{display:grid;gap:16px}
-.page-side{padding-top:clamp(18px,3vw,36px)}
-.side-art{display:flex;justify-content:flex-start}
-.side-art .art{width:min(52%,190px);height:auto;filter:drop-shadow(0 16px 26px rgba(0,0,0,.2))}
-.side-art .art-line{color:var(--accent)}
-.side-art .art-line path,.side-art .art-line circle,.side-art .art-line ellipse,.side-art .art-line rect{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-@media(min-width:900px){.side-sticky{position:sticky;top:72px}}
-.side-name{color:var(--muted);font-size:15px}
-.side h1{font-size:clamp(1.9rem,3.4vw,2.7rem)}
-.side-sub{color:var(--muted)}
-.side-list{list-style:none;margin:0;padding:0;display:grid;gap:10px;font-size:.98rem}
-.side-list li{display:flex;gap:10px;align-items:flex-start}
-.side-list svg{width:17px;height:17px;flex:0 0 auto;color:var(--accent);margin-top:3px}
-
-/* ── вступление ── */
-.lead-block{padding:var(--block) 0}
-.lead-grid{display:grid;gap:clamp(22px,4vw,52px)}
-@media(min-width:860px){.lead-grid.lead-with-art{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center}}
-.lead-art{display:flex;justify-content:center;min-width:0}
-.lead-art .art{width:min(100%,520px);height:auto;filter:drop-shadow(0 26px 44px rgba(0,0,0,.24))}
-.lead-art .art-line{color:var(--accent)}
-.lead-art .art-line path,.lead-art .art-line circle,.lead-art .art-line ellipse,.lead-art .art-line rect{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-.lead-text{max-width:62ch;font-family:var(--display);font-weight:500;font-size:clamp(1.2rem,2.2vw,1.7rem);line-height:1.4}
-
-/* ── галерея ── */
-.gal{padding:var(--block) 0}
-.gal-mosaic .mosaic{display:grid;gap:var(--gap);grid-template-columns:1fr}
-@media(min-width:820px){.gal-mosaic .mosaic{grid-template-columns:repeat(6,1fr)}}
-.mosaic figure{margin:0;position:relative;overflow:hidden;border-radius:var(--radius);background:var(--surface);min-width:0}
-.mosaic img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.mosaic figure:hover img{transform:scale(1.06)}
-@media(min-width:820px){
-  .m-a{grid-column:span 4;grid-row:span 2;aspect-ratio:16/10}
-  .m-b{grid-column:span 2;aspect-ratio:4/3}
-  .m-c{grid-column:span 3;aspect-ratio:16/9}
-  .m-wide{grid-column:span 6;aspect-ratio:21/8}
-  .m-half{grid-column:span 3;aspect-ratio:16/10}
-}
-@media(max-width:819px){.mosaic figure{aspect-ratio:16/10}.m-wide{aspect-ratio:16/9}}
-.strip{display:flex;gap:var(--gap);overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--pad);scrollbar-width:none}
-.strip::-webkit-scrollbar{display:none}
-.strip figure{margin:0;flex:0 0 auto;width:min(76vw,560px);scroll-snap-align:start}
-.strip img{width:100%;border-radius:var(--radius)}
-.collage{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--gap);align-items:start}
-@media(min-width:820px){.collage{grid-template-columns:repeat(6,1fr)}.col-1{grid-column:span 3}.col-2{grid-column:span 3;margin-top:clamp(18px,4vw,54px)}.col-3{grid-column:span 2}.col-4{grid-column:span 4;margin-top:clamp(-40px,-3vw,0px)}.col-5{grid-column:span 2}}
-.collage figure{margin:0;border-radius:var(--radius);overflow:hidden}
-.collage img{width:100%}
-
-@supports (animation-timeline: view()){
-  @media (prefers-reduced-motion: no-preference){
-    .mosaic figure,.collage figure,.strip figure{animation:rise linear both;animation-timeline:view();animation-range:entry 6% cover 42%}
-    @keyframes rise{from{transform:translateY(24px) scale(.975)}to{transform:none}}
-  }
-}
-
-/* ── услуги ── */
-.svc{padding:var(--block) 0}
-.svc-rows-list{border-top:1px solid var(--line)}
-.svc-row{display:grid;gap:6px 30px;padding:clamp(18px,2.4vw,28px) 0;border-bottom:1px solid var(--line);transition:background .25s,box-shadow .25s}
-@media(min-width:820px){.svc-row{grid-template-columns:minmax(0,.9fr) minmax(0,1.5fr)}}
-.svc-row:hover{background:var(--surface);box-shadow:inset 3px 0 0 var(--accent)}
-.svc-row p{color:var(--muted);max-width:56ch}
-.svc-grid{display:grid;gap:var(--gap)}
-@media(min-width:760px){.svc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(min-width:1060px){.svc-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.svc-card{padding:clamp(20px,2.6vw,30px);border:1px solid var(--line);border-radius:var(--radius);display:grid;gap:10px;align-content:start;transition:border-color .25s,transform .25s}
-.svc-card:hover{border-color:var(--accent);transform:translateY(-2px)}
-.svc-idx{font-family:var(--display);font-size:1.6rem;color:var(--accent)}
-.svc-card p,.svc-list p{color:var(--muted)}
-.svc-list{list-style:none;margin:0;padding:0;display:grid;gap:clamp(16px,2.4vw,28px)}
-.svc-list li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(14px,2.4vw,32px);align-items:start}
-.svc-list .num{font-family:var(--display);font-size:clamp(1.6rem,3vw,2.4rem);color:var(--accent);line-height:1}
-
-/* ── цены ── */
-.prices{padding:var(--block) 0;background:var(--surface)}
-.price-table{width:100%;border-collapse:collapse}
-.price-table th,.price-table td{text-align:left;padding:14px 0;border-bottom:1px solid var(--line);font-weight:400;vertical-align:baseline}
-.price-table th{font-family:var(--display);font-size:1.05rem}
-.price-table td{text-align:right;white-space:nowrap;font-weight:600}
-.price-note{display:block;color:var(--muted);font-size:.9rem;font-family:var(--body);font-weight:400}
-
-/* ── преимущества ── */
-.facts{padding:var(--block) 0}
-.facts-photo{position:relative;background-image:var(--photo);background-size:cover;background-position:center;color:#fff}
-.facts-photo::before{content:"";position:absolute;inset:0;background:rgba(12,11,10,.74)}
-.facts-photo .wrap{position:relative;z-index:1}
-.facts-photo h2,.facts-photo li{color:#fff}
-.facts-photo .facts-list svg{color:#fff}
-.facts-list{list-style:none;margin:0;padding:0;display:grid;gap:clamp(14px,2vw,22px)}
-@media(min-width:760px){.facts-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.facts-list li{display:flex;gap:12px;align-items:flex-start;font-size:1.05rem}
-.facts-list svg{width:18px;height:18px;flex:0 0 auto;color:var(--accent);margin-top:4px}
-
-/* ── цифры ── */
-.numbers{padding:var(--block) 0;background:var(--surface)}
-.numbers-row{display:grid;gap:1px;background:var(--line)}
-@media(min-width:720px){.numbers-row{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}}
-.numbers-row div{background:var(--bg);padding:clamp(18px,2.6vw,28px)}
-.numbers b{display:block;font-family:var(--display);font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.05}
-.numbers span{display:block;color:var(--muted);font-size:15px;margin-top:6px}
-
-/* ── вопросы ── */
-.faq{padding:var(--block) 0}
-.faq-list{max-width:860px;border-top:1px solid var(--line)}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 2px;cursor:pointer;font-family:var(--display);font-size:1.05rem;font-weight:600;list-style:none}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary i{position:relative;width:18px;height:18px;flex:0 0 auto}
-.faq summary i::before,.faq summary i::after{content:"";position:absolute;inset:50% 0 auto;height:1px;background:var(--accent);transform:translateY(-50%)}
-.faq summary i::after{transform:translateY(-50%) rotate(90deg)}
-.faq details[open] summary i::after{transform:translateY(-50%) rotate(0)}
-.faq p{padding:0 2px 22px;color:var(--muted);max-width:70ch}
-
-/* ── контакт ── */
-.contact{padding:var(--block) 0}
-.contact-grid{display:grid;gap:clamp(24px,4vw,56px)}
-@media(min-width:880px){.contact-grid{grid-template-columns:1.05fr .95fr;align-items:start}}
-.contact-phone{display:inline-block;font-family:var(--display);font-size:clamp(1.7rem,5vw,3.4rem);line-height:1.05;border-bottom:3px solid var(--accent);padding-bottom:4px}
-.contact-list{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:12px;font-size:1.05rem}
-.contact-list li{display:flex;gap:12px;align-items:flex-start}
-.contact-list svg{width:18px;height:18px;flex:0 0 auto;color:var(--accent);margin-top:3px}
-.contact-list .k{display:block;color:var(--muted);font-size:14px}
-.contact-note{color:var(--muted);max-width:46ch;margin-top:26px}
-.contact-dark{background:var(--ink);color:var(--ink-text)}
-.contact-dark h2{color:var(--ink-text)}
-.contact-dark .contact-list .k,.contact-dark .contact-note{color:var(--ink-muted)}
-.contact-dark .hours th,.contact-dark .hours td{border-color:rgba(255,255,255,.18);color:var(--ink-text)}
-.contact-dark .hours tr[data-today]{color:inherit}
-
-/* ── часы ── */
-.hours{border-collapse:collapse;width:100%;max-width:460px}
-.hours th,.hours td{text-align:left;padding:12px 0;border-bottom:1px solid var(--line);font-weight:400}
-.hours tr:last-child th,.hours tr:last-child td{border-bottom:0}
-.hours td{text-align:right}
-.hours tr[data-today]{font-weight:700;box-shadow:inset 3px 0 0 var(--accent)}
-.hours tr[data-today] th{padding-left:12px;font-weight:700}
-
-/* ── подвал и полоса звонка ── */
-.foot{padding:clamp(26px,4vw,44px) 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
-.contact-dark + .foot{background:var(--ink);color:var(--ink-muted);border-top:0}
-.contact-dark + .foot a{color:var(--ink-text)}
-.foot-in{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
-.callbar{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;padding:12px var(--pad) calc(12px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
-.callbar a{display:flex;align-items:center;justify-content:space-between;gap:14px;background:var(--accent);color:var(--on-accent);padding:15px 18px;border-radius:var(--radius);font-weight:600}
-.callbar .state{color:inherit}
-@media(max-width:719px){.callbar{display:block}.tape-call{display:none}.foot{padding-bottom:110px}}
-.page-main .svc-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr))}
-.page-main .contact-grid{grid-template-columns:minmax(0,1fr)}
-.page-main .contact-phone{font-size:clamp(1.6rem,3.4vw,2.4rem);white-space:nowrap}
-.hero-hours{text-align:left}
-
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <style id="owner-design">
-.tape{background:#26340f;border-bottom:3px solid #8fb33a;color:#f6f8ee;box-shadow:0 8px 22px rgba(20,28,6,.22)}
-.tape .tape-in{padding-top:16px;padding-bottom:16px;font-size:15px}
-.tape .tape-name{font-size:clamp(1.2rem,3vw,1.55rem)}
-.tape .state,.tape .state[data-open="true"]{color:#dfe6cb}
-.tape .state i{background:#aeb59a}
-.tape .state[data-open="true"] i{background:#b7df5a}
-.tape .tape-call{background:#f6f8ee;color:#26340f;border:0;border-radius:999px;padding:9px 18px;font-weight:700}
-.tape a:focus-visible{outline-color:#b7df5a}
-.svc.svc-rows{background:linear-gradient(180deg,#e4ead3 0%,#f0f2e6 100%)}
-.svc.svc-rows h2{font-size:clamp(2rem,6vw,3.6rem)}
-.svc-rows .svc-rows-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:clamp(14px,2vw,22px);border-top:0}
-.svc-rows-list .svc-row{display:flex;flex-direction:column;gap:10px;min-width:0;padding:10px 10px 24px;background:#fdfef9;border:1px solid #d3d8c2;border-radius:22px;box-shadow:0 10px 26px rgba(40,56,14,.08);transition:transform .25s,box-shadow .25s,border-color .25s}
-.svc-rows-list .svc-row::before{content:"";display:block;align-self:stretch;height:170px;margin-bottom:8px;border-radius:15px;background:linear-gradient(#a9552f,#a9552f) center 100px/88px 13px no-repeat,linear-gradient(#c0673d,#c0673d) center 113px/70px 37px no-repeat,radial-gradient(ellipse 50% 50%,#4e691a 97%,transparent 100%) center 24px/36px 82px no-repeat,radial-gradient(ellipse 50% 50%,#6b8e23 97%,transparent 100%) calc(50% - 26px) 54px/54px 34px no-repeat,radial-gradient(ellipse 50% 50%,#86ab33 97%,transparent 100%) calc(50% + 26px) 46px/54px 34px no-repeat,linear-gradient(160deg,#eef3df,#dbe5c0)}
-.svc-rows-list .svc-row:nth-child(2)::before{background:linear-gradient(#2f4a3a,#2f4a3a) center 62px/100px 16px no-repeat,linear-gradient(#3f6650,#3f6650) center 78px/82px 68px no-repeat,linear-gradient(#f0d9c4,#f0d9c4) center 102px/82px 9px no-repeat,linear-gradient(160deg,#f7ebdf,#eed9c6)}
-.svc-rows-list .svc-row:nth-child(3)::before{background:repeating-linear-gradient(90deg,#c9a06a 0 8px,#b4874f 8px 16px) center 72px/92px 76px no-repeat,radial-gradient(ellipse 50% 50%,#4e691a 97%,transparent 100%) calc(50% - 16px) 32px/34px 58px no-repeat,radial-gradient(ellipse 50% 50%,#6b8e23 97%,transparent 100%) calc(50% + 16px) 36px/34px 54px no-repeat,linear-gradient(160deg,#eef3df,#dbe5c0)}
-.svc-rows-list .svc-row:nth-child(4)::before{background:radial-gradient(circle,#8a6142 2px,transparent 3px) 0 0/19px 17px,linear-gradient(#5a3d29,#5a3d29) bottom/100% 62px no-repeat,radial-gradient(ellipse 50% 50%,#6b8e23 97%,transparent 100%) calc(50% - 17px) 76px/38px 22px no-repeat,radial-gradient(ellipse 50% 50%,#86ab33 97%,transparent 100%) calc(50% + 17px) 72px/38px 22px no-repeat,linear-gradient(#4e691a,#4e691a) center 82px/5px 30px no-repeat,linear-gradient(160deg,#f7ebdf,#eed9c6)}
-.svc-rows-list .svc-row:nth-child(5)::before{background:linear-gradient(#2f4a3a,#2f4a3a) center 26px/28px 20px no-repeat,linear-gradient(#f6f8ee,#f6f8ee) center 92px/44px 28px no-repeat,linear-gradient(#6b8e23,#6b8e23) center 46px/68px 104px no-repeat,linear-gradient(160deg,#eef3df,#dbe5c0)}
-.svc-rows-list .svc-row:nth-child(6)::before{background:linear-gradient(#99492a,#99492a) calc(50% - 26px) 34px/16px 62px no-repeat,radial-gradient(ellipse 50% 50%,#5f6b63 97%,transparent 100%) calc(50% - 26px) 88px/38px 62px no-repeat,linear-gradient(#99492a,#99492a) calc(50% + 26px) 88px/14px 60px no-repeat,radial-gradient(ellipse 50% 50%,#5f6b63 97%,transparent 100%) calc(50% + 26px) 28px/32px 68px no-repeat,linear-gradient(160deg,#f7ebdf,#eed9c6)}
-.svc-rows-list .svc-row:nth-child(n+7){background:#26340f;border-color:#26340f}
-.svc-rows-list .svc-row:nth-child(8)::before{background:linear-gradient(#f6f8ee,#f6f8ee) center 92px/100% 7px no-repeat,repeating-linear-gradient(90deg,transparent 0 20px,#f6f8ee 20px 25px) 0 99px/100% 71px no-repeat,radial-gradient(circle,#86ab33 68%,transparent 70%) calc(50% - 44px) 48px/58px 58px no-repeat,radial-gradient(circle,#d98a5b 68%,transparent 70%) calc(50% + 40px) 58px/44px 44px no-repeat,linear-gradient(160deg,#dbe9ee,#eef3df)}
-.svc-rows-list .svc-row h3{font-size:1.35rem;padding:0 14px;overflow-wrap:break-word}
-.svc-rows-list .svc-row p{color:#4f5448;padding:0 14px}
-.svc-rows-list .svc-row:nth-child(n+7) h3{color:#ffffff}
-.svc-rows-list .svc-row:nth-child(n+7) p{color:#dfe6cb}
-.svc-rows-list .svc-row:hover{border-color:#6b8e23;transform:translateY(-4px);box-shadow:0 18px 36px rgba(40,56,14,.18)}
-@supports (animation-timeline: view()){
-  @media (prefers-reduced-motion: no-preference){
-    .svc-rows-list .svc-row{animation:card-up linear backwards;animation-timeline:view();animation-range:entry 0% entry 70%}
-    @keyframes card-up{from{transform:translateY(28px) scale(.97)}to{transform:none}}
-  }
+:root{--sky:#f3dcc4;--mid:#3f6b4a;--deep:#102a1d;--frost:#fbf6ec;--paper:#f8f2e6;--ink:#14301f;--accent:#ffc59a;--on:#14301f;--pop:#d9694a}
+.top{background:color-mix(in srgb,var(--deep) 88%,transparent);border-radius:18px}
+.brand{font-size:1.45rem;letter-spacing:-.03em}
+.btn,.buy button,.top nav a,.tools button{border-radius:12px}
+.hero .herobar{margin:110px 3vw 3vh;padding:clamp(20px,3.4vw,48px);border-radius:120px 24px 24px 24px;background:color-mix(in srgb,var(--paper) 94%,transparent);color:var(--ink);border:0;box-shadow:0 30px 70px rgba(0,0,0,.35);align-items:flex-end}
+.herobar .herotext{flex:1 1 440px}
+.herobar h1{font-size:clamp(1.8rem,4.2vw,4rem);line-height:1.02;letter-spacing:-.03em;margin:12px 0;text-wrap:balance}
+.herobar .badge{display:inline-block;color:var(--paper);background:var(--ink);padding:4px 14px;border-radius:8px}
+.herobar .herohours{color:#8a3a20;opacity:1}
+.herobar .btn.hot{background:var(--ink);color:var(--paper)}
+.say{font-size:clamp(2.8rem,9vw,9rem)}
+.say:nth-child(2){color:var(--accent)}
+.pane{border-radius:24px;margin-left:3vw;margin-right:3vw;background:color-mix(in srgb,var(--paper) 96%,transparent)}
+.pane h2{letter-spacing:-.035em;overflow-wrap:anywhere}
+.phead{border-bottom:3px solid var(--ink);padding-bottom:22px}
+.sample{border-radius:8px;border-width:2px;color:#8a3a20}
+.popular{border-radius:24px 120px 24px 24px}
+.popular .shelf{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;counter-reset:top}
+.shelf .item{perspective:900px}
+#popular .item,#v-catalog .item{background:#fffdf7;border:1px solid color-mix(in srgb,var(--ink) 14%,transparent);border-radius:999px 999px 20px 20px;padding:8px 14px 16px;transition:transform .3s,box-shadow .3s}
+#popular .item:hover,#v-catalog .item:hover{transform:translateY(-8px) rotateX(3deg);box-shadow:0 24px 40px color-mix(in srgb,var(--ink) 22%,transparent)}
+#popular .art,#v-catalog .art{border:0;border-radius:999px 999px 14px 14px;background:radial-gradient(circle at 50% 42%,#ffe0c6 0 38%,transparent 39%),linear-gradient(#dfe9d3 78%,#c9d6bb 78%)}
+#popular .item:nth-child(even) .art{background:radial-gradient(circle at 50% 42%,#eaf1df 0 38%,transparent 39%),linear-gradient(#f6d5bd 78%,#e9bfa2 78%)}
+#popular .item{counter-increment:top;position:relative}
+#popular .item::before{content:counter(top);position:absolute;z-index:1;left:8px;top:8px;width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--paper);font:800 1.2rem/42px var(--disp);text-align:center}
+.buy strong{color:#8a3a20}
+.more{border-radius:12px}
+.svc .shelf{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;counter-reset:svc}
+.svc .art{display:none}
+.svc .item{counter-increment:svc;padding:22px 20px;border-radius:18px;background:#e6eddb;min-height:190px}
+.svc .item::before{content:counter(svc,decimal-leading-zero);font:800 2.4rem/1 var(--disp);color:#8a3a20;margin-bottom:auto}
+.svc .item:nth-child(n+7){background:var(--ink);color:var(--paper)}
+.svc .item:nth-child(n+7)::before{color:var(--accent)}
+.svc .item h3{overflow-wrap:anywhere}
+.svc .item p{margin-bottom:0;opacity:.9}
+.facts ul{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:16px}
+.facts li{border:0;border-radius:18px;background:#f6dcc8;padding:28px;font-size:clamp(1.25rem,2.2vw,1.8rem)}
+.metrics{background:color-mix(in srgb,var(--accent) 96%,transparent);justify-content:space-around;text-align:center;font-weight:700}
+.metrics b{font-size:clamp(3.6rem,11vw,9rem);letter-spacing:-.04em}
+.faq details{border:0;background:#fffdf7;border-radius:16px;padding:4px 20px;margin-top:10px}
+.about{text-align:center}
+.about p{margin-left:auto;margin-right:auto}
+.contact{margin-left:3vw;margin-right:3vw;border-radius:24px 24px 120px 24px}
+.contact h2{font-size:clamp(2.6rem,9vw,8rem)}
+@media(max-width:1000px){.popular .shelf,.svc .shelf{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+.hero .herobar{margin:130px 8px 8px;padding:20px 16px 16px;border-radius:56px 18px 18px 18px}
+.herobar .herotext{flex-basis:100%}
+.herobar h1{font-size:1.6rem}
+.pane,.contact{margin-left:8px;margin-right:8px}
+.popular{border-radius:24px 56px 24px 24px}
+.contact{border-radius:24px 24px 56px 24px}
+.pane h2{font-size:clamp(1.75rem,8.4vw,2.6rem)}
+.popular .shelf{gap:14px 8px}
+.svc .shelf{gap:8px}
+#popular .item,#v-catalog .item{padding:5px 8px 12px}
+#popular .item::before{left:2px;top:2px;width:32px;height:32px;font-size:.95rem;line-height:32px}
+.svc .item{padding:16px 12px;min-height:0}
+.svc .item::before{font-size:1.7rem;margin-bottom:12px}
+.buy button{padding-left:6px;padding-right:6px}
 }
-@media (prefers-reduced-motion: reduce){
-  .svc-rows-list .svc-row{animation:none;transition:none}
-  .svc-rows-list .svc-row:hover{transform:none}
+@supports (animation-timeline:view()){
+.shelf .item,.facts li,.faq details{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 60%}
+#popular .item:hover,#v-catalog .item:hover{box-shadow:0 24px 40px color-mix(in srgb,var(--ink) 22%,transparent)}
 }
+@keyframes rise{from{translate:0 48px;scale:.94}to{translate:0 0;scale:1}}
+@media(prefers-reduced-motion:reduce){.shelf .item,.facts li,.faq details{animation:none}#popular .item:hover,#v-catalog .item:hover{transform:none}}
 </style>
 </head>
-<body class="tone-light scheme-poster">
-<p class="demo-note">To jest strona przykładowa przygotowana jako propozycja dla firmy „Rozkwitnie” (autor: Roman Harmash). Nie jest to oficjalna strona internetowa firmy.</p>
-<header class="tape">
-  <div class="tape-in">
-    <span class="tape-name">Rozkwitnie</span>
-    <span class="state" id="state" data-open="false"><i></i><span id="state-text">…</span></span>
-    <span class="tape-grow"></span>
-    <a class="tape-call" href="tel:+48797279694">+48 797 279 694</a>
-  </div>
+<body data-view="start" data-brand="Rozkwitnie" data-titlefont="Bricolage Grotesque" data-tone="light" data-seed="133542009">
+<div class="sky" aria-hidden="true"></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<header class="top">
+<a class="brand" href="#start">Rozkwitnie</a>
+<nav><a href="#start" data-tab="start">Start</a><a href="#catalog" data-tab="catalog">Asortyment</a><a href="#contact">Kontakt</a><a href="https://www.google.com/maps/search/?api=1&amp;query=Rozkwitnie%2C%20Nowolipki%2013%2C%2000-151%20Warszawa" target="_blank" rel="noopener">Pokaż na mapie</a></nav>
+<div class="tools"><button type="button" id="loginBtn">Zaloguj</button><button type="button" id="cartBtn">Koszyk <b id="cartCount">0</b></button></div>
 </header>
-<main class="page-poster"><section class="hero hero-poster">
-  <img class="art" src="motifs/zahradnictvo.webp" alt="" width="524" height="813" fetchpriority="high" decoding="async">
-  <div class="hero-in">
-    <h1>Rośliny doniczkowe, donice i zieleń na balkon w Śródmieściu</h1>
-    <p class="hero-sub">Rośliny, donice, osłonki, podłoża i nawozy, a także aranżacja zieleni we wnętrzach, na balkonach i tarasach.</p>
-    <div class="hero-foot">
-      <div class="hero-cta"><a class="btn btn-fill" href="tel:+48797279694">Zadzwoń +48 797 279 694</a><span class="hero-note">O dostępność konkretnej rośliny można zapytać telefonicznie.</span></div>
-      <div class="hero-hours"><span class="k">Godziny otwarcia</span><span class="v">Pon.–Pt. 11:00–20:00 · Sob. 11:00–17:00</span></div>
-    </div>
-  </div>
+<main>
+<div class="view" id="v-start">
+<section class="hero">
+<p class="bigname" aria-hidden="true">Rozkwitnie</p>
+<div class="herobar"><div class="herotext"><p class="badge">Sklep z roślinami · Śródmieście</p><h1>Rośliny doniczkowe, donice i zieleń na balkon w Śródmieściu</h1><p class="sub">Rośliny, donice, osłonki, podłoża i nawozy, a także aranżacja zieleni we wnętrzach, na balkonach i tarasach.</p><p class="sub herohours">Pon.–Pt. 11:00–20:00 · Sob. 11:00–17:00</p></div><div class="acts"><a class="btn hot" href="tel:+48797279694">Zadzwoń</a><a class="btn line" href="https://www.google.com/maps/search/?api=1&amp;query=Rozkwitnie%2C%20Nowolipki%2013%2C%2000-151%20Warszawa" target="_blank" rel="noopener">Pokaż na mapie</a></div></div>
 </section>
-<section class="lead-block"><div class="wrap lead-grid">
-    <p class="lead-text">Rozkwitnie to sklep z roślinami doniczkowymi w warszawskim Śródmieściu. Są tu też donice, osłonki i to, co przydaje się w uprawie. Firma zajmuje się również zielenią we wnętrzach oraz na balkonach i tarasach.</p>
-  </div></section>
-<section class="svc svc-rows"><div class="wrap">
-    <h2>Co oferujemy</h2>
-    <div class="svc-rows-list"><article class="svc-row"><h3>Rośliny doniczkowe</h3><p>Rośliny w doniczkach do domowej kolekcji.</p></article><article class="svc-row"><h3>Donice</h3><p>Donice na rośliny, także o oryginalnych wzorach.</p></article><article class="svc-row"><h3>Osłonki</h3><p>Osłonki na doniczki z roślinami.</p></article><article class="svc-row"><h3>Podłoża</h3><p>Podłoża do uprawy roślin.</p></article><article class="svc-row"><h3>Nawozy</h3><p>Nawozy do roślin.</p></article><article class="svc-row"><h3>Akcesoria do uprawy</h3><p>Rzeczy, które przydają się przy uprawie roślin.</p></article><article class="svc-row"><h3>Zieleń we wnętrzach</h3><p>Aranżacja wnętrz z użyciem roślin.</p></article><article class="svc-row"><h3>Balkony i tarasy</h3><p>Aranżacja zieleni na balkonach i tarasach.</p></article></div>
-  </div></section>
-<section class="facts"><div class="wrap">
-    <h2>Warto wiedzieć</h2>
-    <ul class="facts-list"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3.6 8.4 3 3 5.8-6.4"/></svg><span>Sklep jest dostępny dla osób poruszających się na wózkach.</span></li><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3.6 8.4 3 3 5.8-6.4"/></svg><span>Sklep zapraszał też na bezpłatne warsztaty roślinne bez zapisów.</span></li></ul>
-  </div></section>
-<section class="numbers"><div class="wrap">
-    <div class="numbers-row"><div><b>5/5</b><span>ocena w serwisie Złota Firma</span></div><div><b>461</b><span>liczba ocen w serwisie Złota Firma</span></div></div>
-  </div></section>
-<section class="faq"><div class="wrap">
-    <h2>Częste pytania</h2>
-    <div class="faq-list"><details><summary><span>Co można kupić w sklepie?</span><i aria-hidden="true"></i></summary><p>Rośliny doniczkowe, donice, osłonki, podłoża, nawozy i akcesoria do uprawy.</p></details><details><summary><span>Czy firma urządza zieleń na balkonach i tarasach?</span><i aria-hidden="true"></i></summary><p>Tak, a także we wnętrzach. O warunki i koszt prosimy zapytać telefonicznie.</p></details><details><summary><span>Czy sklep jest dostępny dla osób na wózkach?</span><i aria-hidden="true"></i></summary><p>Tak, według danych OpenStreetMap.</p></details><details><summary><span>Kiedy są warsztaty roślinne?</span><i aria-hidden="true"></i></summary><p>Nie mamy informacji o kolejnych terminach. Można o nie zapytać telefonicznie.</p></details><details><summary><span>Czy sklep jest otwarty w niedzielę?</span><i aria-hidden="true"></i></summary><p>Nie mamy potwierdzonej informacji o niedzieli. Przed wizytą prosimy zadzwonić w godzinach otwarcia.</p></details></div>
-  </div></section>
+<div class="walk"><p class="say">Rośliny doniczkowe</p><p class="say">Donice</p><p class="say">Osłonki</p></div>
+<section class="popular pane" id="popular"><div class="phead"><h2>Najpopularniejsze</h2><p class="sample">Przykładowe produkty i ceny</p></div><div class="shelf"><article class="item"><div class="art" data-art="monstera" data-i="0"></div><h3>Monstera deliciosa</h3><p>Duże, powycinane liście, które dobrze wyglądają w salonie.</p><div class="buy"><strong>79 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="ficus" data-i="1"></div><h3>Fikus sprężysty</h3><p>Roślina o grubych, błyszczących liściach.</p><div class="buy"><strong>69 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="syngonium" data-i="2"></div><h3>Syngonium</h3><p>Liście w kształcie strzały, ładne także na półce.</p><div class="buy"><strong>35 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="calathea" data-i="3"></div><h3>Kalatea</h3><p>Wzorzyste liście dla miłośników wilgotniejszych miejsc.</p><div class="buy"><strong>49 zł</strong><button type="button" data-add>Do koszyka</button></div></article></div><a class="btn dark more" href="#catalog">Cały asortyment</a></section>
+<section class="svc pane" id="services"><div class="phead"><h2>Co oferujemy</h2></div><div class="shelf"><article class="item"><div class="art" data-art="" data-i="4"></div><h3>Rośliny doniczkowe</h3><p>Rośliny w doniczkach do domowej kolekcji.</p></article><article class="item"><div class="art" data-art="" data-i="5"></div><h3>Donice</h3><p>Donice na rośliny, także o oryginalnych wzorach.</p></article><article class="item"><div class="art" data-art="" data-i="6"></div><h3>Osłonki</h3><p>Osłonki na doniczki z roślinami.</p></article><article class="item"><div class="art" data-art="" data-i="7"></div><h3>Podłoża</h3><p>Podłoża do uprawy roślin.</p></article><article class="item"><div class="art" data-art="" data-i="8"></div><h3>Nawozy</h3><p>Nawozy do roślin.</p></article><article class="item"><div class="art" data-art="" data-i="9"></div><h3>Akcesoria do uprawy</h3><p>Rzeczy, które przydają się przy uprawie roślin.</p></article><article class="item"><div class="art" data-art="" data-i="10"></div><h3>Zieleń we wnętrzach</h3><p>Aranżacja wnętrz z użyciem roślin.</p></article><article class="item"><div class="art" data-art="" data-i="11"></div><h3>Balkony i tarasy</h3><p>Aranżacja zieleni na balkonach i tarasach.</p></article></div></section>
+<section class="facts pane"><div class="phead"><h2>Warto wiedzieć</h2></div><ul><li>Sklep jest dostępny dla osób poruszających się na wózkach.</li><li>Sklep zapraszał też na bezpłatne warsztaty roślinne bez zapisów.</li></ul></section>
+<section class="metrics pane"><div><b>5/5</b>ocena w serwisie Złota Firma</div><div><b>461</b>liczba ocen w serwisie Złota Firma</div></section>
+<section class="faq pane"><div class="phead"><h2>Częste pytania</h2></div><details><summary>Co można kupić w sklepie?</summary><p>Rośliny doniczkowe, donice, osłonki, podłoża, nawozy i akcesoria do uprawy.</p></details><details><summary>Czy firma urządza zieleń na balkonach i tarasach?</summary><p>Tak, a także we wnętrzach. O warunki i koszt prosimy zapytać telefonicznie.</p></details><details><summary>Czy sklep jest dostępny dla osób na wózkach?</summary><p>Tak, według danych OpenStreetMap.</p></details><details><summary>Kiedy są warsztaty roślinne?</summary><p>Nie mamy informacji o kolejnych terminach. Można o nie zapytać telefonicznie.</p></details><details><summary>Czy sklep jest otwarty w niedzielę?</summary><p>Nie mamy potwierdzonej informacji o niedzieli. Przed wizytą prosimy zadzwonić w godzinach otwarcia.</p></details></section>
+<section class="about pane"><h2>Rozkwitnie</h2><p>Rozkwitnie to sklep z roślinami doniczkowymi w warszawskim Śródmieściu. Są tu też donice, osłonki i to, co przydaje się w uprawie. Firma zajmuje się również zielenią we wnętrzach oraz na balkonach i tarasach.</p></section>
 
-
-<section class="contact contact-dark"><div class="wrap contact-grid">
-    <div>
-      <h2>Kontakt</h2>
-      <a class="contact-phone" href="tel:+48797279694">+48 797 279 694</a>
-      <ul class="contact-list"><li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 14s4.5-4 4.5-7.5a4.5 4.5 0 0 0-9 0C3.5 10 8 14 8 14z"/><circle cx="8" cy="6.4" r="1.6"/></svg><span><span class="k">Adres</span>Nowolipki 13, 00-151 Warszawa</span></li></ul>
-      <p class="contact-note">O dostępność konkretnej rośliny można zapytać telefonicznie.</p>
-    </div>
-    <div><table class="hours" aria-label="Godziny otwarcia"><tbody><tr data-day="1"><th>Poniedziałek</th><td>11:00–20:00</td></tr><tr data-day="2"><th>Wtorek</th><td>11:00–20:00</td></tr><tr data-day="3"><th>Środa</th><td>11:00–20:00</td></tr><tr data-day="4"><th>Czwartek</th><td>11:00–20:00</td></tr><tr data-day="5"><th>Piątek</th><td>11:00–20:00</td></tr><tr data-day="6"><th>Sobota</th><td>11:00–17:00</td></tr><tr data-day="7"><th>Niedziela</th><td>—</td></tr></tbody></table></div>
-  </div></section></main>
-<div class="callbar"><a href="tel:+48797279694"><span>Zadzwoń</span><span id="bar-state">+48 797 279 694</span></a></div>
-<footer class="foot"><div class="wrap foot-in">
-    <span>Rozkwitnie — Warszawa</span>
-    
-    <span><a href="tel:+48797279694">+48 797 279 694</a></span>
-    <span><a href="https://www.openstreetmap.org/node/8630410968" rel="nofollow noopener">Dane lokalizacyjne: OpenStreetMap</a></span>
-  </div></footer>
+<section class="contact" id="contact">
+<h2>Kontakt</h2>
+<div class="cgrid">
+<div><p class="addr">Nowolipki 13, 00-151 Warszawa</p><a class="btn hot" href="https://www.google.com/maps/search/?api=1&amp;query=Rozkwitnie%2C%20Nowolipki%2013%2C%2000-151%20Warszawa" target="_blank" rel="noopener">Pokaż na mapie</a><p class="note">O dostępność konkretnej rośliny można zapytać telefonicznie.</p></div>
+<div class="hours"><p class="state" id="state"><span id="state-text">Godziny otwarcia</span></p><table><tr data-day="1"><td>Poniedziałek</td><td>11:00–20:00</td></tr><tr data-day="2"><td>Wtorek</td><td>11:00–20:00</td></tr><tr data-day="3"><td>Środa</td><td>11:00–20:00</td></tr><tr data-day="4"><td>Czwartek</td><td>11:00–20:00</td></tr><tr data-day="5"><td>Piątek</td><td>11:00–20:00</td></tr><tr data-day="6"><td>Sobota</td><td>11:00–17:00</td></tr><tr data-day="7"><td>Niedziela</td><td>—</td></tr></table></div>
+<ul class="links"><li><a href="tel:+48797279694">+48 797 279 694</a></li><li><a href="https://www.facebook.com/rozkwitnie" target="_blank" rel="noopener nofollow">Facebook</a></li><li><a href="https://www.instagram.com/rozkwitnie" target="_blank" rel="noopener nofollow">Instagram</a></li></ul>
+</div>
+</section>
+</div>
+<div class="view" id="v-catalog"><section class="pane"><div class="phead"><h2>Asortyment</h2><p class="sample">Przykładowe produkty i ceny</p></div><div class="shelf"><article class="item"><div class="art" data-art="monstera" data-i="0"></div><h3>Monstera deliciosa</h3><p>Duże, powycinane liście, które dobrze wyglądają w salonie.</p><div class="buy"><strong>79 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="ficus" data-i="1"></div><h3>Fikus sprężysty</h3><p>Roślina o grubych, błyszczących liściach.</p><div class="buy"><strong>69 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="syngonium" data-i="2"></div><h3>Syngonium</h3><p>Liście w kształcie strzały, ładne także na półce.</p><div class="buy"><strong>35 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="calathea" data-i="3"></div><h3>Kalatea</h3><p>Wzorzyste liście dla miłośników wilgotniejszych miejsc.</p><div class="buy"><strong>49 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="fern" data-i="4"></div><h3>Nefrolepis</h3><p>Gęsta paproć, która lubi wilgotne powietrze.</p><div class="buy"><strong>45 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="succulent" data-i="5"></div><h3>Zestaw sukulentów</h3><p>Małe rośliny na jasny parapet.</p><div class="buy"><strong>39 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="anthurium" data-i="6"></div><h3>Anturium</h3><p>Błyszczące liście i wyraziste, barwne kwiatostany.</p><div class="buy"><strong>59 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="pot" data-i="7"></div><h3>Donica ceramiczna</h3><p>Prosta forma, która pasuje do wielu roślin.</p><div class="buy"><strong>55 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="vase" data-i="8"></div><h3>Osłonka na doniczkę</h3><p>Ozdobne okrycie dla zwykłej doniczki produkcyjnej.</p><div class="buy"><strong>42 zł</strong><button type="button" data-add>Do koszyka</button></div></article><article class="item"><div class="art" data-art="can" data-i="9"></div><h3>Konewka pokojowa</h3><p>Wąska wylewka ułatwia podlewanie między liśćmi.</p><div class="buy"><strong>49 zł</strong><button type="button" data-add>Do koszyka</button></div></article></div></section></div>
+</main>
+<footer><div><p class="demo-note">To jest strona przykładowa przygotowana jako propozycja dla firmy „Rozkwitnie” (autor: Roman Harmash). Nie jest to oficjalna strona internetowa firmy.</p><p><a href="https://www.openstreetmap.org/node/8630410968" rel="nofollow noopener">Dane lokalizacyjne: OpenStreetMap</a></p></div></footer>
+<dialog id="cart"><div class="dhead"><h2>Koszyk</h2><button type="button" class="x">Zamknij</button></div><ul id="cartList"></ul><p id="cartEmpty">Koszyk jest pusty.</p><p class="total"><span>Razem</span><strong id="cartTotal">0</strong></p><button type="button" class="btn dark" id="order">Zamów</button><p class="note" id="orderNote" hidden>Demonstracja: nic nie jest wysyłane ani zapisywane.</p></dialog>
+<dialog id="login"><div class="dhead"><h2>Zaloguj</h2><button type="button" class="x">Zamknij</button></div><form><label>E-mail<input type="email" autocomplete="off"></label><label>Hasło<input type="password" autocomplete="off"></label><button class="btn dark">Zaloguj</button></form><p class="note" id="loginNote" hidden>Demonstracja: nic nie jest wysyłane ani zapisywane.</p></dialog>
 <script>
 (function () {
   var rows = [[1,"11:00","20:00"],[2,"11:00","20:00"],[3,"11:00","20:00"],[4,"11:00","20:00"],[5,"11:00","20:00"],[6,"11:00","17:00"]];
@@ -390,5 +274,9 @@ p{margin:0}
   if (tr) tr.setAttribute('data-today', 'true');
 })();
 </script>
+<script src="three.kit.js" defer></script>
+<script src="kit.js" defer></script>
+<script src="engine.js" defer></script>
+<script src="page.js" defer></script>
 </body>
 </html>
